@@ -14,14 +14,14 @@ const DEFAULTS = {
   speed: 120,
   direction: 'left', // 'left' | 'right' | 'up' | 'down'
   width: '100%',
-  logoHeight: 28,
+  logoHeight: 128,
   gap: 32,
   pauseOnHover: undefined,
   hoverSpeed: undefined,
   fadeOut: true,
   fadeOutWidth: 0.12,
   scaleOnHover: false,
-  layout: 'line', // 'line' | 'wave' | 'arc' | 'orbit'
+  layout: 'orbit', // 'line' | 'wave' | 'arc' | 'orbit'
   bend: 0.5,
   focus: 0,
   magnify: 0,

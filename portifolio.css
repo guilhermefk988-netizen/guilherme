@@ -62,7 +62,7 @@ h2 {
   background: rgba(0, 0, 0, 0.452);
   position: fixed;
   z-index: 10;
-  backdrop-filter: blur(0.1rem);
+  backdrop-filter: blur(0.5rem);
 
   nav {
     width: 100%;
@@ -203,7 +203,7 @@ h2 {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 0 0 14vw 1vw;
+    padding: 0 0 10vw 2vw;
     gap: 1rem;
 
     h1 {
@@ -245,7 +245,6 @@ h2 {
     }
   }
   .butão__main {
-    padding: 0 4vw;
     button {
       color: white;
       font-family: var(--texto);
@@ -395,29 +394,42 @@ h2 {
     flex-direction: column;
     justify-content: center;
     padding: 0 4vw;
+    position: relative;
+    z-index: 2;
     gap: 1rem;
   }
   .imagens__tecnologias {
-    width: 60vw;
+    width: 100%;
     height: 100%;
-    background: rgba(137, 43, 226, 0.233);
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    .alinhar__imagens {
+      width: 100%;
+      height: 80%;
+    }
+    img {
+      scale: 1;
+    }
   }
 }
 
 @media (max-width: 768px) {
   .Sessão__tecnologias {
     flex-direction: column;
-   .texto__tecnologias{
-    width: 100%;
-height: 50%;
-h2{
-    font-size: clamp(2.8rem,10vw,12rem);
-}
-   }
-   .imagens__tecnologias{
- width: 100%;
-height: 50%;
-   }
+    .texto__tecnologias {
+      width: 100%;
+      height: 50%;
+      h2 {
+        font-size: clamp(2.8rem, 10vw, 12rem);
+      }
+    }
+    .imagens__tecnologias {
+      width: 100%;
+      height: 50%;
+    }
   }
 }
 
@@ -475,7 +487,7 @@ height: 50%;
     gap: 1rem;
     margin-top: 2vw;
     font-size: var(--p);
-    width: clamp(10rem,20vw,30rem);
+    width: clamp(10rem, 20vw, 30rem);
     font-family: var(--texto);
     border: none;
     color: white;
@@ -484,12 +496,12 @@ height: 50%;
   }
 }
 
-@media (max-width:768px) {
-    .Sessão__sobreMIM{
-        h2{
-            width: 110%;
-        }
+@media (max-width: 768px) {
+  .Sessão__sobreMIM {
+    h2 {
+      width: 110%;
     }
+  }
 }
 
 .footer {
@@ -516,14 +528,14 @@ height: 50%;
       z-index: -1;
     }
   }
-  h3{
+  h3 {
     font-size: 1vw;
   }
-  h2{
+  h2 {
     font-size: 4vw;
     line-height: 3.5vw;
   }
-  p{
+  p {
     font-weight: 200;
   }
   .parte__grid {
@@ -535,57 +547,56 @@ height: 50%;
     width: 100%;
     position: relative;
     z-index: 2;
-    height: clamp(10rem,20vw,30rem);
+    height: clamp(10rem, 20vw, 30rem);
 
-     button{
-        width: 15vw;
-        padding: 1vw 0.3vw;
-        font-family: var(--texto);
-    background: none;
-    color: white;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
-    border-radius: 2vw;
-    background: linear-gradient(
-    90deg,
-    #1d2128 0%,
-    #191c23 45%,
-    #14161c 75%,
-    #111317 100%
-);
-    border: 1px solid transparent;
-background:
-    linear-gradient(#111317, #111317) padding-box,
-    linear-gradient(
+    button {
+      width: clamp(10rem, 15vw, 20rem);
+      padding: clamp(0.3rem, 1vw, 2rem) clamp(0.1rem, 0.3vw, 1rem);
+      font-family: var(--texto);
+      background: none;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      border-radius: 2vw;
+      background: linear-gradient(
         90deg,
-        rgba(255,255,255,.22),
-        rgba(255,255,255,.08),
-        rgba(255,160,90,.85),
-        rgba(255,120,40,1)
-    ) border-box;
-    box-shadow:
-    0 0 25px rgba(255,130,50,.18),
-    0 0 12px rgba(255,255,255,.06),
-    inset 0 1px 2px rgba(255,255,255,.08);
+        #1d2128 0%,
+        #191c23 45%,
+        #14161c 75%,
+        #111317 100%
+      );
+      border: 1px solid transparent;
+      background:
+        linear-gradient(#111317, #111317) padding-box,
+        linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.22),
+            rgba(255, 255, 255, 0.08),
+            rgba(255, 160, 90, 0.85),
+            rgba(255, 120, 40, 1)
+          )
+          border-box;
+      box-shadow:
+        0 0 25px rgba(255, 130, 50, 0.18),
+        0 0 12px rgba(255, 255, 255, 0.06),
+        inset 0 1px 2px rgba(255, 255, 255, 0.08);
+    }
   }
-  
-  }
-  .parte__grid:nth-child(2){
+  .parte__grid:nth-child(2) {
     align-items: center;
     flex-direction: row;
     gap: 1rem;
   }
-  .icones__rede{
+  .icones__rede {
     display: flex;
     gap: 1rem;
   }
- 
 }
 
-@media (max-width:768px) {
-   .footer{
+@media (max-width: 768px) {
+  .footer {
     grid-template-columns: repeat(2, 45%);
-   }
+  }
 }
