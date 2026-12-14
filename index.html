@@ -7,6 +7,7 @@
     <title>Portifolio</title>
     <link rel="stylesheet" href="portifolio.css">
     <link rel="stylesheet" href="./animações/carrosel.css">
+    <script defer src="portifolio.js"></script>
     <link rel="stylesheet" href="./animações/iconesTecnologias.css">
     <script src="./animações/carrosel.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,30 +21,33 @@
 
     <header class="header">
         <nav>
-            <a href="#">Início</a>
-            <a href="#">Projetos</a>
-            <a href="#">Sobre</a>
-            <a href="#">Contato</a>
+            <a href="#Inicio">Início</a>
+            <a href="#Projetos">Projetos</a>
+            <a href="#Sobre">Sobre</a>
+            <a href="#Contato">Contato</a>
         </nav>
     </header>
 
-    <main class="main">
+    <main id="Inicio" class="main">
 
-        <div class="textoEU">
-            <h3>OLÁ, EU SOU</h3>
-            <h1>
-                Guilherme
-                <span>Fernandes</span>
-            </h1>
-            <p>Desenvolvedor front end apaixonado por
-                tecnologia, inovação e grandes ideias.</p>
+        <div class="alinhar__noCentro">
+            <div class="textoEU">
+                <h3>OLÁ, EU SOU</h3>
+                <h1>
+                    Guilherme
+                    <span>Fernandes</span>
+                </h1>
+                <p>Desenvolvedor front end apaixonado por
+                    tecnologia, inovação e grandes ideias.</p>
+
+            </div>
             <div class="butão__main">
-                <button>Ver meus projetos <div class="seta"><img width="24" height="24"
+                <a href="#Projetos"> Ver meus projetos
+                    <div class="seta"><img width="24" height="24"
                             src="https://img.icons8.com/material-outlined/24/f5f5f5/right.png" alt="right" /></div>
-                    </button>
+                </a>
             </div>
         </div>
-
         <div class="nomeFundo">
             <h2>GUILHERME</h2>
             <h2>FERNANDES</h2>
@@ -57,7 +61,7 @@
         </div>
     </main>
 
-    <section class="Sessão__Projetos">
+    <section id="Projetos" class="Sessão__Projetos">
 
         <div class="texto__projetos">
             <h3>MEUS PROJETOS</h3>
@@ -89,7 +93,7 @@
 
         <div class="imagens__tecnologias">
             <div class="alinhar__imagens">
-            <div id="logos" style="padding: 40px 0"></div>
+                <div id="logos" style="padding: 40px 0"></div>
             </div>
         </div>
 
@@ -98,17 +102,27 @@
         </div>
     </section>
 
-    <section class="Sessão__sobreMIM">
+    <section id="Sobre" class="Sessão__sobreMIM">
 
         <div class="sobre__min__texto">
-            <h3>SOBRE MIM</h3>
-            <h2>Um desenvolvedor
-                com visão de futuro.</h2>
-            <p>Apaixonado por tecnologia desde sempre, busco
-                aprender, criar e evoluir. Meu foco é construir soluções
-                incríveis e deixar minha marca no mundo da tecnologia.</p>
-            <button>Saiba mais sobre mim<img width="24" height="24"
-                    src="https://img.icons8.com/material-outlined/24/f5f5f5/right.png" alt="right" /></button>
+            <div class="textos__Sobre__MIn">
+                <div class="textoMin ativo">
+                    <h3>SOBRE MIM</h3>
+                    <h2><span> Um desenvolvedor</span>
+                        com visão de futuro.</h2>
+                    <p>Apaixonado por tecnologia desde sempre, busco
+                        aprender, criar e evoluir. Meu foco é construir soluções
+                        incríveis e deixar minha marca no mundo da tecnologia.</p>
+                </div>
+                <div class="textoMin">
+                    <h3>SOBRE MIM</h3>
+                    <h2><span> A mente por trás do</span> código.</h2>
+                    <p>Desenvolvedor front-end focado em criar experiências digitais modernas, combinando design, animações e performance. Atualmente estudo Node.js e MongoDB para desenvolver aplicações cada vez mais completas.</p>
+                </div>
+            </div>
+            <button class="passarTexto">Saiba mais sobre mim<img width="24" height="24"
+                    src="https://img.icons8.com/material-outlined/24/f5f5f5/right.png" alt="right" />
+                </button>
         </div>
 
         <div class="EU__de__Costa">
@@ -120,7 +134,7 @@
         </div>
     </section>
 
-    <footer class="footer">
+    <footer id="Contato" class="footer">
 
         <div class="parte__grid">
             <h3>Saiba mais sobre mim</h3>
@@ -174,42 +188,42 @@
         preset: 'cylinder',
         transparent: true,
         fit: 'contain',
-    cardWidth: 600,
-    aspectRatio: 380 / 220,   // = 1.73 → altura continua 220
-    gap: 40,
+        cardWidth: 600,
+        aspectRatio: 380 / 220,   // = 1.73 → altura continua 220
+        gap: 40,
         items: [
-            { src: './imagensSites/joia.png', title: 'Joia', subtitle: 'Colar', href: 'https://guilhermefk988-netizen.github.io/joia/'},
-            { src: './imagensSites/VIAGEM.png', title: 'Viagem', subtitle: 'Brinco', href: 'https://guilhermefk988-netizen.github.io/Viagem/' },
-            { src: './imagensSites/loja.png', title: 'Loja', subtitle: 'Brinco', href: 'https://guilhermefk988-netizen.github.io/loja/' },
-            { src: './imagensSites/bmw.png', title: 'BMW ', subtitle: 'Brinco', href: 'https://guilhermefk988-netizen.github.io/BMW/' },
-            { src: './imagensSites/clima.png', title: 'Clima', subtitle: 'Brinco', href: 'https://guilhermefk988-netizen.github.io/Clima/' },
+            { src: './imagensSites/joia.png', title: 'Joia', subtitle: 'Site luxo', href: 'https://guilhermefk988-netizen.github.io/joia/' },
+            { src: './imagensSites/VIAGEM.png', title: 'Viagem', subtitle: 'Landing page de turismo', href: 'https://guilhermefk988-netizen.github.io/Viagem/' },
+            { src: './imagensSites/loja.png', title: 'Loja', subtitle: 'Loja virtual', href: 'https://guilhermefk988-netizen.github.io/loja/' },
+            { src: './imagensSites/bmw.png', title: 'BMW ', subtitle: 'Experiência automotiva', href: 'https://guilhermefk988-netizen.github.io/BMW/' },
+            { src: './imagensSites/clima.png', title: 'Clima', subtitle: 'Aplicação meteorológica', href: 'https://guilhermefk988-netizen.github.io/Clima/' },
 
         ],
-         focusOnClick: false,   // não gira ao clicar, só abre
-    onItemClick: (item) => {
-        window.open(item.href, '_blank', 'noopener');   // nova aba
-        // ou, na mesma aba: window.location.href = item.href;
-    },
+        focusOnClick: false,   // não gira ao clicar, só abre
+        onItemClick: (item) => {
+            window.open(item.href, '_blank', 'noopener');   // nova aba
+            // ou, na mesma aba: window.location.href = item.href;
+        },
         captions: true
     });
     import { createLogoLoop } from './animações/iconesTecnologias.js';
 
     createLogoLoop('#logos', {
-     logos: [
-      { src: 'https://cdn.simpleicons.org/html5',      alt: 'HTML5',      title: 'HTML5' },
-      { src: 'https://cdn.simpleicons.org/css',     alt: 'CSS3',       title: 'CSS3' },
-      { src: 'https://cdn.simpleicons.org/javascript', alt: 'JavaScript', title: 'JavaScript' },
-      { src: 'https://cdn.simpleicons.org/react',      alt: 'React',      title: 'React' },
-      { src: 'https://cdn.simpleicons.org/gsap',       alt: 'GSAP',       title: 'GSAP' },
-      { src: 'https://cdn.simpleicons.org/nodedotjs',  alt: 'Node.js',    title: 'Node.js' },
-      { src: 'https://cdn.simpleicons.org/express/ffffff', alt: 'Express', title: 'Express' },
-      { src: 'https://cdn.simpleicons.org/git',        alt: 'Git',        title: 'Git' },
-      { src: 'https://cdn.simpleicons.org/github/ffffff',  alt: 'GitHub',  title: 'GitHub' }
-    ],
+        logos: [
+            { src: 'https://cdn.simpleicons.org/html5', alt: 'HTML5', title: 'HTML5' },
+            { src: 'https://cdn.simpleicons.org/css', alt: 'CSS3', title: 'CSS3' },
+            { src: 'https://cdn.simpleicons.org/javascript', alt: 'JavaScript', title: 'JavaScript' },
+            { src: 'https://cdn.simpleicons.org/react', alt: 'React', title: 'React' },
+            { src: 'https://cdn.simpleicons.org/gsap', alt: 'GSAP', title: 'GSAP' },
+            { src: 'https://cdn.simpleicons.org/nodedotjs', alt: 'Node.js', title: 'Node.js' },
+            { src: 'https://cdn.simpleicons.org/express/ffffff', alt: 'Express', title: 'Express' },
+            { src: 'https://cdn.simpleicons.org/git', alt: 'Git', title: 'Git' },
+            { src: 'https://cdn.simpleicons.org/github/ffffff', alt: 'GitHub', title: 'GitHub' }
+        ],
         speed: 100,
         logoHeight: 40,
         gap: 60,
-            labels: 'hover'
+        labels: 'hover'
 
     });
 </script>

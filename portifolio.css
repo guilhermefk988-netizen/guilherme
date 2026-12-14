@@ -9,6 +9,10 @@ body {
   font-family: var(--texto);
   color: white;
 }
+html{
+    scroll-behavior: smooth;
+
+}
 :root {
   --titulo: Geist;
   --texto: Inter;
@@ -112,6 +116,10 @@ h2 {
   height: 100dvh;
   position: relative;
   z-index: 3;
+  display: flex;
+  overflow: hidden;
+  flex-direction: column;
+
   .fundoEu {
     width: 100%;
     height: 100%;
@@ -195,22 +203,31 @@ h2 {
       color: transparent;
     }
   }
+  .alinhar__noCentro {
+    width: 5rem;
+    position: absolute;
+    z-index: 2;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
   .textoEU {
     width: clamp(25rem, 45vw, 70rem);
-    height: 100%;
-    position: absolute;
+    height: 50%;
+    position: relative;
     z-index: 2;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding: 0 0 10vw 2vw;
+    padding: 0 2vw;
     gap: 1rem;
 
     h1 {
       display: flex;
       flex-direction: column;
       justify-content: center;
-      font-size: clamp(5rem, 8vw, 12rem);
+      font-size: clamp(4rem, 8vw, 12rem);
       line-height: clamp(5rem, 7vw, 10rem);
       font-weight: 600;
       font-family: var(--titulo);
@@ -245,7 +262,13 @@ h2 {
     }
   }
   .butão__main {
-    button {
+    position: relative;
+    display: flex;
+    justify-content: start;
+    padding: 0 2vw;
+    width: clamp(25rem, 35vw, 70rem);
+    z-index: 3;
+    a {
       color: white;
       font-family: var(--texto);
       background: none;
@@ -255,6 +278,7 @@ h2 {
       justify-content: center;
       gap: 0.5rem;
       cursor: pointer;
+      text-decoration: none;
     }
     .seta {
       width: clamp(2.5rem, 3vw, 5rem);
@@ -296,11 +320,22 @@ h2 {
       align-items: center;
       justify-content: center;
     }
+    .alinhar__noCentro{
+      bottom: 0;
+      height: 50%;
+      z-index: 4;
+      width: 100%;
+      position: absolute;
+    }
     p {
       width: 100%;
       display: flex;
       align-items: center;
       justify-content: center;
+    }
+    .butão__main{
+      position: absolute;
+      bottom: 0;
     }
   }
 }
@@ -452,6 +487,7 @@ h2 {
       z-index: -1;
     }
   }
+
   .sobre__min__texto {
     width: clamp(25rem, 45vw, 70rem);
     height: 100%;
@@ -462,6 +498,42 @@ h2 {
     gap: 1rem;
     position: relative;
     z-index: 2;
+
+    .textos__Sobre__MIn {
+      width: clamp(25rem, 40vw, 70rem);
+      height: 35%;
+      position: relative;
+    }
+    .textoMin {
+      position: absolute;
+      height: 100%;
+      top: 100%;
+      transition: 1s;
+      opacity: 0;
+
+      span {
+        position: relative;
+      }
+      span::after {
+        content: "";
+        width: 0%;
+        height: 0.3rem;
+        background: red;
+        position: absolute;
+        transition: 0.5s ease;
+        transition-delay: 1s;
+        bottom: 0;
+        left: 0;
+      }
+    }
+    .textoMin.ativo {
+      position: absolute;
+      opacity: 1;
+      top: 0;
+            span::after {
+              width: 100%;
+            }
+    }
   }
   .EU__de__Costa {
     width: clamp(25rem, 55vw, 80rem);
@@ -492,14 +564,14 @@ h2 {
     border: none;
     color: white;
     position: relative;
-    z-index: 3;
+    z-index: 5;
   }
 }
 
 @media (max-width: 768px) {
   .Sessão__sobreMIM {
     h2 {
-      width: 110%;
+      width: 100%;
     }
   }
 }
