@@ -513,6 +513,7 @@ h2 {
 
       span {
         position: relative;
+
       }
       span::after {
         content: "";
@@ -520,7 +521,7 @@ h2 {
         height: 0.3rem;
         background: red;
         position: absolute;
-        transition: 0.5s ease;
+        transition: 1.9s ease;
         transition-delay: 1s;
         bottom: 0;
         left: 0;
